@@ -1,0 +1,22 @@
+# gui-uxdoccom
+
+> Free, open source tools by gui-uxdoccom: small utilities for the Mac and for designers. This page is the index of the project sites hosted under gui-uxdoccom.github.io.
+
+## Projects
+
+- [Low Note](https://gui-uxdoccom.github.io/low-note/): macOS menu bar app that shows a JBL speaker's battery level and sends a notification before it runs out. Supports the JBL Go 4. Formerly called JBL Battery.
+- [PlayIsPlay](https://gui-uxdoccom.github.io/PlayIsPlay/): macOS app that stops Apple Music opening when you press the play key, and sends the key to Spotify or your own player.
+- [Pencil to Figma](https://gui-uxdoccom.github.io/pencildev-to-figma/): open source Figma plugin that imports Pencil.dev designs into Figma.
+
+## Source
+
+- [Low Note source](https://github.com/gui-uxdoccom/low-note)
+- [PlayIsPlay source](https://github.com/gui-uxdoccom/PlayIsPlay)
+- [Pencil to Figma source](https://github.com/gui-uxdoccom/pencildev-to-figma)
+- [Low Note summary for AI tools](https://gui-uxdoccom.github.io/low-note/llms.txt)
+
+## Optional
+
+- [gui-ux.com](https://gui-ux.com/): the author's site
+- [blog.gui-ux.com](https://blog.gui-ux.com/): the author's blog
+- [Danger Globe](https://dangerglobe.com/)

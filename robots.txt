@@ -1,0 +1,5 @@
+# All crawlers are welcome on every page of this site and its project sites.
+User-agent: *
+Allow: /
+
+Sitemap: https://gui-uxdoccom.github.io/sitemap.xml

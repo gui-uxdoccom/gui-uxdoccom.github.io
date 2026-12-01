@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gui-uxdoccom: small tools for the Mac and for designers</title>
+<meta name="description" content="Free, open source tools by gui-uxdoccom: Low Note, PlayIsPlay and Pencil to Figma.">
+<link rel="canonical" href="https://gui-uxdoccom.github.io/">
+<meta property="og:title" content="gui-uxdoccom">
+<meta property="og:description" content="Small tools for the Mac and for designers. Free and open source.">
+<meta property="og:url" content="https://gui-uxdoccom.github.io/">
+<meta property="og:type" content="website">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="Plain-text summary of this site">
+<style>
+  :root {
+    --paper: #eef1f6;
+    --ink: #141a2e;
+    --ink-soft: #4a5470;
+    --rule: #cfd6e4;
+    --link: #2644b8;
+    --band: #e1e7f2;
+    /* Display type is the system serif (New York on a Mac); text is the system sans. */
+    --display: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+    --text: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.125rem/1.6 var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--link); text-underline-offset: 0.2em; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--link); outline-offset: 4px; border-radius: 4px; }
+
+  .skip { position: absolute; left: -999px; top: 0; background: var(--paper); padding: 0.5rem 1rem; }
+  .skip:focus { left: 0.5rem; top: 0.5rem; }
+
+  .page { max-width: 52rem; margin: 0 auto; padding: clamp(3rem, 12vw, 8rem) clamp(1.25rem, 5vw, 3rem) 4rem; }
+
+  header p.by { margin: 0 0 1.25rem; font-size: 1rem; color: var(--ink-soft); }
+  h1 {
+    margin: 0;
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(2.6rem, 8.5vw, 5.25rem);
+    line-height: 1.02; letter-spacing: -0.025em;
+    max-width: 14ch;
+  }
+  header p.lead { margin: 1.5rem 0 0; max-width: 46ch; color: var(--ink-soft); font-size: clamp(1.1rem, 2.2vw, 1.25rem); }
+
+  h2 {
+    margin: clamp(3.5rem, 10vw, 6rem) 0 0.75rem;
+    font: 600 1rem/1.4 var(--text); color: var(--ink-soft);
+  }
+
+  /* Each project is one row: a large name, what it does, and where the code is. */
+  .projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .projects li {
+    display: grid; grid-template-columns: 1fr; gap: 0.35rem 2rem;
+    padding: 1.6rem 0; border-bottom: 1px solid var(--rule);
+  }
+  @media (min-width: 44rem) {
+    .projects li { grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; }
+    .projects .meta { grid-column: 2; grid-row: 1; text-align: right; }
+    .projects .what { grid-column: 1 / -1; }
+  }
+  .projects .name {
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(1.9rem, 5.5vw, 3rem); line-height: 1.1; letter-spacing: -0.02em;
+    color: var(--ink); text-decoration: none;
+  }
+  .projects .name:hover, .projects .name:focus-visible { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.14em; }
+  .projects .what { margin: 0; max-width: 52ch; }
+  .projects .meta { margin: 0; font-size: 1rem; color: var(--ink-soft); white-space: nowrap; }
+
+  .more { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .more li { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); font-size: 1.2rem; }
+
+  footer { margin-top: clamp(3.5rem, 10vw, 6rem); font-size: 0.95rem; color: var(--ink-soft); }
+  footer p { margin: 0 0 0.5rem; max-width: 60ch; }
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<div class="page">
+  <header>
+    <p class="by">gui-uxdoccom</p>
+    <h1>Small tools for the Mac and for designers</h1>
+    <p class="lead">Things I made because I needed them myself. All free and open source.</p>
+  </header>
+
+  <main>
+    <h2 id="projects">Projects</h2>
+    <ul class="projects">
+      <li>
+        <a class="name" href="https://gui-uxdoccom.github.io/low-note/">Low Note</a>
+        <p class="meta">macOS app, <a href="https://github.com/gui-uxdoccom/low-note" aria-label="Low Note source code">source</a></p>
+        <p class="what">Your JBL speaker's battery in the Mac menu bar, with a note before it runs out.</p>
+      </li>
+      <li>
+        <a class="name" href="https://gui-uxdoccom.github.io/PlayIsPlay/">PlayIsPlay</a>
+        <p class="meta">macOS app, <a href="https://github.com/gui-uxdoccom/PlayIsPlay" aria-label="PlayIsPlay source code">source</a></p>
+        <p class="what">Stops Apple Music opening when you press play on a Mac, and sends the key to Spotify or your own player.</p>
+      </li>
+      <li>
+        <a class="name" href="https://gui-uxdoccom.github.io/pencildev-to-figma/">Pencil to Figma</a>
+        <p class="meta">Figma plugin, <a href="https://github.com/gui-uxdoccom/pencildev-to-figma" aria-label="Pencil to Figma source code">source</a></p>
+        <p class="what">An importer that brings Pencil.dev designs into Figma.</p>
+      </li>
+    </ul>
+
+    <h2 id="more">Know more about me</h2>
+    <ul class="more">
+      <li><a href="https://gui-ux.com/">gui-ux.com</a></li>
+      <li><a href="https://blog.gui-ux.com/">blog.gui-ux.com</a></li>
+      <li><a href="https://dangerglobe.com/">Danger Globe 🤘🌐</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>More code on <a href="https://github.com/gui-uxdoccom">GitHub</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
