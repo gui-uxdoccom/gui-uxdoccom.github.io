@@ -6,7 +6,7 @@ Live at [gui-uxdoccom.github.io](https://gui-uxdoccom.github.io/).
 
 ## What is here
 
-- `index.html`: the page. Plain HTML and CSS, no build step and no JavaScript.
+- `index.html`: the page. Plain HTML and CSS with no build step. Its only script is Umami, which counts visits anonymously without cookies.
 - `robots.txt`: tells search engines they may read every page, and where the sitemap is. It only works at the root of a domain, which is why it lives in this repo and covers the project sites too.
 - `sitemap.xml`: the addresses of this page and each project site.
 - `llms.txt`: a plain-text summary of the projects for AI tools.
